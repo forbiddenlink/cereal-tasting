@@ -6,6 +6,8 @@
 **Live demo:** [cereal-tasting.vercel.app](https://cereal-tasting.vercel.app)  
 **Repo:** [github.com/forbiddenlink/cereal-tasting](https://github.com/forbiddenlink/cereal-tasting)
 
+![Demo: browsing the Cellar, adding a cereal to the tasting flight, the pairings page and the certificate ceremony](docs/demo.gif)
+
 ---
 
 ## What it is
